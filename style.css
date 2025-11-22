@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.header .logo {
+    width: 150px;
+}
+
+.header p {
+    font-size: 18px;
+    color: #555;
+}
+
+.main-content {
+    display: flex;
+    padding: 20px;
+}
+
+.certificate {
+    flex: 2;
+    padding-right: 20px;
+    border-right: 1px solid #ddd;
+}
+
+.certificate p {
+    color: #777;
+}
+
+.certificate h1 {
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.certificate h2 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.certificate h2 a {
+    color: #337ab7;
+    text-decoration: none;
+}
+
+.certificate h2 a:hover {
+    text-decoration: underline;
+}
+
+.signature {
+    margin-top: 50px;
+}
+
+.signature p {
+    margin: 0;
+}
+
+.sidebar {
+    flex: 1;
+    padding-left: 20px;
+}
+
+.sidebar p {
+    margin: 5px 0;
+}
+
+.sidebar h3 {
+    margin: 10px 0;
+}
+
+.sidebar h3 a {
+    color: #337ab7;
+    text-decoration: none;
+}
+
+.sidebar h3 a:hover {
+    text-decoration: underline;
+}
+
+.course-image {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.skills {
+    margin-top: 10px;
+}
+
+.skills span {
+    display: inline-block;
+    background-color: #eee;
+    padding: 5px 10px;
+    margin: 2px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #337ab7;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+    margin-top: 10px;
+    width: calc(100% - 40px);
+}
+
+.btn:hover {
+    background-color: #286090;
+}
+
+.share {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    color: #337ab7;
+    text-decoration: none;
+}
+
+.share:hover {
+    text-decoration: underline;
+}
+
+.footer {
+    padding: 20px;
+    border-top: 1px solid #ddd;
+    text-align: center;
+}

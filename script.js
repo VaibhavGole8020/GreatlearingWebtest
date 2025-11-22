@@ -1,0 +1,1 @@
+// This file is intentionally left blank as all the required functionality has been implemented directly in the HTML.
